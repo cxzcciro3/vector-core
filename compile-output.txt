@@ -1,0 +1,425 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.cicero.vector:vector-core >--------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ vector-core ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ vector-core ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 34 source files with javac [debug parameters release 21] to target\classes
+[INFO] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/SecurityConfig.java: H:\programmingProjects\vector-core\vector-core\src\main\java\com\cicero\vector\core\security\SecurityConfig.java uses or overrides a deprecated API.
+[INFO] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/SecurityConfig.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/AuthController.java:[47,46] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/AuthController.java:[48,45] cannot find symbol
+  symbol:   method getEmail()
+  location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[28,49] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[32,25] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[33,31] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[34,61] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[40,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.cicero.vector.core.domain.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[43,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[45,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[51,64] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[51,84] cannot find symbol
+  symbol:   method getPassword()
+  location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[54,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[57,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.cicero.vector.core.domain.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[60,28] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[62,28] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[72,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.cicero.vector.core.domain.User
+  reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[77,32] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[79,32] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[24,55] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[29,20] cannot find symbol
+  symbol:   method getPasswordHash()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[34,20] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[44,20] cannot find symbol
+  symbol:   method getStatus()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[54,20] cannot find symbol
+  symbol:   method getStatus()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[30,32] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[42,61] cannot find symbol
+  symbol:   method getId()
+  location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[44,29] cannot find symbol
+  symbol:   method setIndexingStatus(com.cicero.vector.core.domain.IndexingStatus)
+  location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[48,21] cannot find symbol
+  symbol:   variable log
+  location: class com.cicero.vector.core.service.DocumentService
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[48,70] cannot find symbol
+  symbol:   method getId()
+  location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[49,29] cannot find symbol
+  symbol:   method setIndexingStatus(com.cicero.vector.core.domain.IndexingStatus)
+  location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[65,13] cannot find symbol
+  symbol:   variable log
+  location: class com.cicero.vector.core.service.DocumentService
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[71,56] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[78,70] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[84,70] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[25,32] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.document.DocumentResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[26,24] cannot find symbol
+  symbol:   method getId()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[27,27] cannot find symbol
+  symbol:   method getTitle()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[28,30] cannot find symbol
+  symbol:   method getFileName()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[29,33] cannot find symbol
+  symbol:   method getContentType()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[30,26] cannot find symbol
+  symbol:   method getSize()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[31,36] cannot find symbol
+  symbol:   method getIndexingStatus()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[32,31] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/VectorAiClient.java:[18,38] constructor VectorIndexRequest in class com.cicero.vector.core.dto.vector.VectorIndexRequest cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/VectorAiClient.java:[28,39] constructor VectorSearchRequest in class com.cicero.vector.core.dto.vector.VectorSearchRequest cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String,int
+  reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[27,75] cannot find symbol
+  symbol:   method getId()
+  location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[40,94] cannot find symbol
+  symbol:   method getId()
+  location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[47,31] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.dto.search.HistoryResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[48,26] cannot find symbol
+  symbol:   method getId()
+  location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[49,33] cannot find symbol
+  symbol:   method getQueryText()
+  location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[50,34] cannot find symbol
+  symbol:   method getParameters()
+  location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[51,35] cannot find symbol
+  symbol:   method getResultCount()
+  location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[52,33] cannot find symbol
+  symbol:   method getCreatedAt()
+  location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[24,70] cannot find symbol
+  symbol:   method getQuery()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[24,90] cannot find symbol
+  symbol:   method getTopK()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[28,20] cannot find symbol
+  symbol:   method getFilters()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[29,42] cannot find symbol
+  symbol:   method getFilters()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[31,35] cannot find symbol
+  symbol:   method getTopK()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[33,55] cannot find symbol
+  symbol:   method getResults()
+  location: variable response of type com.cicero.vector.core.dto.vector.VectorSearchResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[33,87] cannot find symbol
+  symbol:   method getResults()
+  location: variable response of type com.cicero.vector.core.dto.vector.VectorSearchResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[36,46] cannot find symbol
+  symbol:   method builder()
+  location: class com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[38,35] cannot find symbol
+  symbol:   method getQuery()
+  location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/exception/GlobalExceptionHandler.java:[21,9] cannot find symbol
+  symbol:   variable log
+  location: class com.cicero.vector.core.exception.GlobalExceptionHandler
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/exception/GlobalExceptionHandler.java:[46,9] cannot find symbol
+  symbol:   variable log
+  location: class com.cicero.vector.core.exception.GlobalExceptionHandler
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetailsService.java:[22,16] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+  required: no arguments
+  found:    com.cicero.vector.core.domain.User
+  reason: actual and formal argument lists differ in length
+[INFO] 63 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.572 s
+[INFO] Finished at: 2026-03-16T19:03:10-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:compile (default-compile) on project vector-core: Compilation failure: Compilation failure: 
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/AuthController.java:[47,46] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/AuthController.java:[48,45] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[28,49] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[32,25] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[33,31] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[34,61] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.RegisterRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[40,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.cicero.vector.core.domain.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[43,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[45,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[51,64] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[51,84] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[54,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.auth.LoginRequest
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[57,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.cicero.vector.core.domain.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[60,28] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[62,28] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[72,41] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.cicero.vector.core.domain.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[77,32] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.auth.AuthResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/AuthService.java:[79,32] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[24,55] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[29,20] cannot find symbol
+[ERROR]   symbol:   method getPasswordHash()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[34,20] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[44,20] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetails.java:[54,20] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[30,32] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[42,61] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[44,29] cannot find symbol
+[ERROR]   symbol:   method setIndexingStatus(com.cicero.vector.core.domain.IndexingStatus)
+[ERROR]   location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[48,21] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.cicero.vector.core.service.DocumentService
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[48,70] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[49,29] cannot find symbol
+[ERROR]   symbol:   method setIndexingStatus(com.cicero.vector.core.domain.IndexingStatus)
+[ERROR]   location: variable savedDoc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[65,13] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.cicero.vector.core.service.DocumentService
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[71,56] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[78,70] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/DocumentService.java:[84,70] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[25,32] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.document.DocumentResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[26,24] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[27,27] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[28,30] cannot find symbol
+[ERROR]   symbol:   method getFileName()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[29,33] cannot find symbol
+[ERROR]   symbol:   method getContentType()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[30,26] cannot find symbol
+[ERROR]   symbol:   method getSize()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[31,36] cannot find symbol
+[ERROR]   symbol:   method getIndexingStatus()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/dto/document/DocumentResponse.java:[32,31] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable doc of type com.cicero.vector.core.domain.Document
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/VectorAiClient.java:[18,38] constructor VectorIndexRequest in class com.cicero.vector.core.dto.vector.VectorIndexRequest cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/VectorAiClient.java:[28,39] constructor VectorSearchRequest in class com.cicero.vector.core.dto.vector.VectorSearchRequest cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String,int
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[27,75] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[40,94] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: class com.cicero.vector.core.domain.User
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[47,31] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.dto.search.HistoryResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[48,26] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[49,33] cannot find symbol
+[ERROR]   symbol:   method getQueryText()
+[ERROR]   location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[50,34] cannot find symbol
+[ERROR]   symbol:   method getParameters()
+[ERROR]   location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[51,35] cannot find symbol
+[ERROR]   symbol:   method getResultCount()
+[ERROR]   location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/controller/HistoryController.java:[52,33] cannot find symbol
+[ERROR]   symbol:   method getCreatedAt()
+[ERROR]   location: variable query of type com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[24,70] cannot find symbol
+[ERROR]   symbol:   method getQuery()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[24,90] cannot find symbol
+[ERROR]   symbol:   method getTopK()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[28,20] cannot find symbol
+[ERROR]   symbol:   method getFilters()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[29,42] cannot find symbol
+[ERROR]   symbol:   method getFilters()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[31,35] cannot find symbol
+[ERROR]   symbol:   method getTopK()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[33,55] cannot find symbol
+[ERROR]   symbol:   method getResults()
+[ERROR]   location: variable response of type com.cicero.vector.core.dto.vector.VectorSearchResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[33,87] cannot find symbol
+[ERROR]   symbol:   method getResults()
+[ERROR]   location: variable response of type com.cicero.vector.core.dto.vector.VectorSearchResponse
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[36,46] cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class com.cicero.vector.core.domain.SearchQuery
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/service/SearchService.java:[38,35] cannot find symbol
+[ERROR]   symbol:   method getQuery()
+[ERROR]   location: variable request of type com.cicero.vector.core.dto.search.SearchRequestDto
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/exception/GlobalExceptionHandler.java:[21,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.cicero.vector.core.exception.GlobalExceptionHandler
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/exception/GlobalExceptionHandler.java:[46,9] cannot find symbol
+[ERROR]   symbol:   variable log
+[ERROR]   location: class com.cicero.vector.core.exception.GlobalExceptionHandler
+[ERROR] /H:/programmingProjects/vector-core/vector-core/src/main/java/com/cicero/vector/core/security/CustomUserDetailsService.java:[22,16] constructor CustomUserDetails in class com.cicero.vector.core.security.CustomUserDetails cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    com.cicero.vector.core.domain.User
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
